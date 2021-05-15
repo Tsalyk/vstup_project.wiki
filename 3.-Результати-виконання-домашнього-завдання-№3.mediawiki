@@ -37,4 +37,5 @@
  
 Також є два додаткові статичні методи класу AbitInfoADT, які відповідають за зчитування даних з датабаз та повернення їх у вигляді пайтонівських cловників.
 
+==== Діаграми класу та ADT ====
 [https://github.com/Tsalyk/vstup_project/blob/main/chance_flask/static/img/class_diagram.png Діаграма класу AbitInfoADT]
