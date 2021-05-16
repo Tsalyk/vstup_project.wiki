@@ -6,16 +6,17 @@
 
 == Результати обчислювальних експериментів ==
 
-Для експериментів було обрано спеціальність 'Системний аналіз' в Українському Католицькому Університеті. Обирався рейтинговий бал із проміжку [190;200] та повертався % шансу вступу на спеціальність.
+Для експериментів було обрано спеціальність ''''Системний аналіз'''' в '''Українському Католицькому Університеті'''. Обирався рейтинговий бал із проміжку [190;200] та повертався % шансу вступу на спеціальність.
 
-Chance of entrance into Системний аналіз with rate grade 190: 0 %
-Chance of entrance into Системний аналіз with rate grade 191: 0 %
-Chance of entrance into Системний аналіз with rate grade 192: 28.62 %
-Chance of entrance into Системний аналіз with rate grade 193: 62.87 %
-Chance of entrance into Системний аналіз with rate grade 194: 100 %
-Chance of entrance into Системний аналіз with rate grade 195: 100 %
-Chance of entrance into Системний аналіз with rate grade 196: 100 %
-Chance of entrance into Системний аналіз with rate grade 197: 100 %
-Chance of entrance into Системний аналіз with rate grade 198: 100 %
-Chance of entrance into Системний аналіз with rate grade 199: 100 %
-Chance of entrance into Системний аналіз with rate grade 200: 100 %
+</p>Chance of entrance into Системний аналіз with rate grade 190: '''0 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 191: '''0 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 192: '''28.62 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 193: '''62.87 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 194: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 195: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 196: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 197: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 198: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 199: '''100 %'''<p>
+</p>Chance of entrance into Системний аналіз with rate grade 200: '''100 %'''<p>
+</p><p>
